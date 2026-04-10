@@ -89,10 +89,8 @@ params:
   socialIcons:
     - name: github
       url: "https://github.com/hynseok"
-    - name: instagram
-      url: "https://instagram.com/hynseok"
-    - name: stackoverflow
-      url: "https://stackoverflow.com"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/hynseok/"
 
   # analytics:
   #  google:

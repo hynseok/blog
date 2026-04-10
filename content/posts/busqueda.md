@@ -27,7 +27,7 @@ ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 UseHugoToc: true
 cover:
-    image: "posts/cover/hackthebox.jpeg" # image path/url
+    image: "posts/cover/hackthebox.png" # image path/url
     alt: "cover-image"
 
 editPost:
@@ -89,7 +89,7 @@ Finished
 ===============================================================
 ```
 
-!![busqueda1.png](images/busqueda/busqueda1.png)
+![busqueda1.png](images/busqueda/busqueda1.png)
 - 직접 접근해 보면 검색어를 입력하면 여러 웹 플랫폼들에 대한 검색 uri를 알려주는 페이지가 나옵니다.
 - `Searchor 2.4.0`을 사용했다는 것을 알 수 있습니다.
 
@@ -157,7 +157,7 @@ $ cat .git/config
 	merge = refs/heads/main
 ```
 - git config 파일을 보면 `gitea.searcher.htb`에 cody, `jh1usoih2bkjaspwe92`라는 크레덴셜로 로그인을 하는 url이 있습니다.
-- `jh1usoih2bkjaspwe92`으로 svc 계정에 ssh 접속을 시도해 봅니다.
+- `jh1usoih2bkjaspwe92`비밀번호를 통해  svc 계정으로 ssh 접속을 시도해 봅니다.
 
 ```shell
 $ sudo -l
@@ -190,7 +190,7 @@ f84a6b33fb5a   mysql:8              "docker-entrypoint.s…"   2 years ago   Up 
 
 
 ![busqueda2.png](images/busqueda/busqueda2.png)
-- 확인 결과 github와 같이 git 저장소 호스팅 웹서비스였습니다.
+- 확인 결과 gitea는 github나 gitlab과 같은 git 저장소 호스팅 웹서비스였습니다.
 
 ``` shell
 $ sudo /usr/bin/python3 /opt/scripts/system-checkup.py docker-inspect '{{json .}}' gitea
