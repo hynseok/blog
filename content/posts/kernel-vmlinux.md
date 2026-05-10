@@ -17,7 +17,6 @@ description: "linux의 vmlinux와 vmlinuz가 무엇인지 알아보는 글"
 # canonicalURL: "https://canonical.url/to/page"
 disableHLJS: true # to disable highlightjs
 disableShare: false
-disableHLJS: false
 hideSummary: false
 searchHidden: false
 ShowReadingTime: true

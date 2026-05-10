@@ -17,7 +17,6 @@ description: "QEMU를 사용하여 Ubuntu VM에 커스텀 리눅스 커널을 �
 # canonicalURL: "https://canonical.url/to/page"
 disableHLJS: true # to disable highlightjs
 disableShare: false
-disableHLJS: false
 hideSummary: false
 searchHidden: false
 ShowReadingTime: true

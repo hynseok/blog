@@ -80,11 +80,11 @@ params:
   # home-info mode
   homeInfoParams:
     Title: "I want to be a Hacker \U0001F44B"
-    Content: |
-      I've spent years managing and developing user-centric services, which led to a strong interest in services' security and reliability. This interest drew me to **System Security** and **Rust** - a language designed for memory safety.   
-      &nbsp;
-
-      I acquired South Korea's **Engineer Information Security(정보보안기사)** national certification. Now, I'm taking a step further into the offensive side by preparing for the **OSCP(Offensive Security Certified Professional)** certification.   
+    Content: | 
+      I'm a security researcher at [KAIST](https://www.kaist.ac.kr) [CySecLab](https://cysec.kr), currently exploring hardware-software codesign for security — building safer processors with [Chisel](https://www.chisel-lang.org).
+      
+      
+      Previously worked on [Rust](https://rust-lang.org), Compiler Instrumentation, Memory Sanitizing & Fuzzing, and OS Security. I believe true security demands full-stack thinking: from type systems down to silicon.
 
   socialIcons:
     - name: github
