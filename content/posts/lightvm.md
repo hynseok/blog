@@ -232,7 +232,7 @@ LightVM은Xen의 toolstack을 최적화하여 VM의 부팅 시간을 2.3ms 까�
 3. **scheduling contension**: 이는 Xen 아키텍처의 한계이기도 하지만, 높은 density를 가지는 환경에서 round robin으로 스케줄링을 하는 방식으로 인해 CPU contension이 발생하는 모습을 보이고 있습니다. 따라서 짧은 workload를 가진 경량화된 VM에 대해 새로운 스케줄러 연구가 필요해 보입니다.
 
 ### Current Landscape
-1. **Current Xen**: 논문에서는 Xen의 XenStore가 대규모 VM 생성의 병목 지점이 되기 때문에 noxs를 제안했습니다. 현재 XenStore는 여전히 Xen 아키텍처에 존재하며 이를 없애는 대신 XenStore를 Stub domain으로 분리하여 Dom0상의 병목이 되지 않도록 최적화를 하여 문제를 완화하는 방향을 택했습니다. 그리고 **`dom0less`** 기능을 도입하여 시스템 부팅 시 XenStore를 비롯한 Dom0의 개입 없이 VM을 즉시 부팅시키는 기능이 메인라인에 도입되어 널리 사용되고 있습니다.
-2. **Automated Unikernel Buildsystem**: 이 논문의 연구팀은 언급한 unikernel의 portability 문제를 해결하기 위해 **Unikraft**라는 연구를 발표했습니다. Unikraft는 Linux Foundation 산하의 공식 오픈소스 프로젝트로 독립하여 성공을 거두었으며, 현재 경량/고속의 unikernel을 배포하기 위한 표준 프레임워크 중 하나로 자리잡았습니다.
+1. **Current Xen**: 논문에서는 Xen의 XenStore가 대규모 VM 생성의 병목 지점이 되기 때문에 noxs를 제안했습니다. 현재 XenStore는 여전히 Xen 아키텍처에 존재합니다. 다만 이 논문은 XenStore의 dependency를 제거하려는 시도들에 영향을 주었고, Xen은 **`dom0less`** 기능을 도입하여 시스템 부팅 시 XenStore를 비롯한 Dom0의 개입 없이 VM을 즉시 부팅시키는 기능이 메인라인에 도입되어 사용되고 있습니다.
+2. **Automated Unikernel Buildsystem**: 이 논문의 연구팀은 언급한 unikernel의 portability 문제를 해결하기 위해 **Unikraft**라는 연구를 발표했습니다. Unikraft는 Linux Foundation 및 Xen Project 산하의 공식 오픈소스 프로젝트로 독립하여 성공을 거두었으며, 현재 경량/고속의 unikernel을 배포하기 위한 표준 프레임워크 중 하나로 자리잡았습니다.
 3. **Current Virtualization Techniques**: AWS Firecracker는 러스트로 작성된 경량의 VMM이며, Tinyx와 유사하게 불필요한 드라이버 및 서브시스템을 제거하여 커스텀 빌드된 이미지를 사용해 125ms 이내의 부팅 속도를 제공하는 AWS의 기술입니다. Kata Container는 논문에서 언급한 컨테이너 생태계의 도구를 적극 활용하기위해 쿠버네티스 환경에 통합되어 일반적인 컨테이너를 배포하듯 명령을 내리지만 실제로는 내부적으로 경량의 VM이 실행되도록 하는 방식으로 동작합니다. 또한 대안적인 접근으로 구글은 호스트 커널을 공유하지 않고 userspace에서 systemcall을 샌드박싱하는 방식으로 가상화를 하는 gVisor를 새로운 기법으로 제안했습니다.
 
