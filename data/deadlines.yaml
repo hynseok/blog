@@ -39,36 +39,13 @@ tags:
     group: tier
 
 conferences:
-  # ===================== Security =====================
-  - id: asiaccs2027
-    title: "ASIACCS 2027"
-    full_name: "ACM Asia Conference on Computer and Communications Security"
-    url: "https://asiaccs2027.cityu.edu.mo/index.html"
-    place: "Macau, China"
-    date: "May 2027"
-    tags: ["SEC", "TIER2"]
-    timezone: "AoE"
-    expected: false
-    deadline: "2026-12-11 23:59"
-    notification: "2027-03-31"
-
-  - id: esorics2027-c1
-    title: "ESORICS 2027 (Cycle 1)"
-    full_name: "European Symposium on Research in Computer Security"
-    url: "https://conf.laas.fr/esorics/"
-    place: "TBD"
-    date: "Sep 2027"
-    tags: ["SEC", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-01-09 23:59"
-
+  # ===================== Security (Tier-1) =====================
   - id: ccs2027-c1
     title: "ACM CCS 2027 (Cycle 1)"
     full_name: "ACM Conference on Computer and Communications Security"
     url: "https://www.sigsac.org/ccs/CCS2027/"
-    place: "TBD"
-    date: "Nov 2027"
+    place: "Atlanta, GA, USA"
+    date: "Oct 11–15, 2027"
     tags: ["SEC", "TIER1"]
     timezone: "AoE"
     expected: true
@@ -87,34 +64,12 @@ conferences:
     deadline: "2027-01-26 23:59"
     notification: "2027-05-06"
 
-  - id: raid2027
-    title: "RAID 2027"
-    full_name: "International Symposium on Research in Attacks, Intrusions and Defenses"
-    url: "https://raid2026.org/"
-    place: "TBD"
-    date: "Oct 2027"
-    tags: ["SEC", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-04-16 23:59"
-
-  - id: esorics2027-c2
-    title: "ESORICS 2027 (Cycle 2)"
-    full_name: "European Symposium on Research in Computer Security"
-    url: "https://conf.laas.fr/esorics/"
-    place: "TBD"
-    date: "Sep 2027"
-    tags: ["SEC", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-04-21 23:59"
-
   - id: ccs2027-c2
     title: "ACM CCS 2027 (Cycle 2)"
     full_name: "ACM Conference on Computer and Communications Security"
     url: "https://www.sigsac.org/ccs/CCS2027/"
-    place: "TBD"
-    date: "Nov 2027"
+    place: "Atlanta, GA, USA"
+    date: "Oct 11–15, 2027"
     tags: ["SEC", "TIER1"]
     timezone: "AoE"
     expected: true
@@ -130,17 +85,6 @@ conferences:
     timezone: "AoE"
     expected: true
     deadline: "2027-05-06 23:59"
-
-  - id: acsac2027
-    title: "ACSAC 2027"
-    full_name: "Annual Computer Security Applications Conference"
-    url: "https://www.acsac.org/"
-    place: "TBD"
-    date: "Dec 2027"
-    tags: ["SEC", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-05-26 23:59"
 
   - id: sp2028-c1
     title: "IEEE S&P (Oakland) 2028 (Cycle 1)"
@@ -164,19 +108,98 @@ conferences:
     expected: true
     deadline: "2027-08-19 23:59"
 
-  # ===================== Hardware & Architecture =====================
-  - id: ches2027-r3
-    title: "CHES 2027 (Round 3)"
-    full_name: "IACR Transactions on Cryptographic Hardware and Embedded Systems"
-    url: "https://ches.iacr.org/"
+  - id: sp2028-c2
+    title: "IEEE S&P (Oakland) 2028 (Cycle 2)"
+    full_name: "IEEE Symposium on Security and Privacy"
+    url: "https://www.ieee-security.org/TC/SP-Index.html"
     place: "TBD"
-    date: "Sep 2027"
-    tags: ["HW", "SEC", "TIER2"]
+    date: "May 2028"
+    tags: ["SEC", "TIER1"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-11-17 23:59"
+
+  # ===================== Security (Tier-2) =====================
+  - id: eurosp2027
+    title: "IEEE EuroS&P 2027"
+    full_name: "IEEE European Symposium on Security and Privacy"
+    url: "https://eurosp2027.ieee-security.org/"
+    place: "Madrid, Spain"
+    date: "Jul 5–9, 2027"
+    tags: ["SEC", "TIER2"]
     timezone: "AoE"
     expected: false
-    deadline: "2027-01-15 23:59"
-    note: "TCHES Quarterly Issue 3"
+    abstract_deadline: "2026-11-25 23:59"
+    deadline: "2026-12-02 23:59"
 
+  - id: asiaccs2027-r2
+    title: "ASIACCS 2027 (Round 2)"
+    full_name: "ACM Asia Conference on Computer and Communications Security"
+    url: "https://asiaccs2027.cityu.edu.mo/index.html"
+    place: "Macau, China"
+    date: "Jul 12–16, 2027"
+    tags: ["SEC", "TIER2"]
+    timezone: "AoE"
+    expected: false
+    deadline: "2026-12-11 23:59"
+    notification: "2027-03-31"
+
+  - id: esorics2027-c1
+    title: "ESORICS 2027 (Cycle 1)"
+    full_name: "European Symposium on Research in Computer Security"
+    url: "https://conf.laas.fr/esorics/"
+    place: "Vienna, Austria"
+    date: "Sep 13–17, 2027"
+    tags: ["SEC", "TIER2"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-01-09 23:59"
+
+  - id: raid2027
+    title: "RAID 2027"
+    full_name: "International Symposium on Research in Attacks, Intrusions and Defenses"
+    url: "https://raid2026.org/"
+    place: "Chicago, IL, USA"
+    date: "Oct 2027"
+    tags: ["SEC", "TIER2"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-04-16 23:59"
+
+  - id: esorics2027-c2
+    title: "ESORICS 2027 (Cycle 2)"
+    full_name: "European Symposium on Research in Computer Security"
+    url: "https://conf.laas.fr/esorics/"
+    place: "Vienna, Austria"
+    date: "Sep 13–17, 2027"
+    tags: ["SEC", "TIER2"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-04-21 23:59"
+
+  - id: acsac2027
+    title: "ACSAC 2027"
+    full_name: "Annual Computer Security Applications Conference"
+    url: "https://www.acsac.org/"
+    place: "TBD"
+    date: "Dec 6–10, 2027"
+    tags: ["SEC", "TIER2"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-05-26 23:59"
+
+  - id: eurosp2028
+    title: "IEEE EuroS&P 2028"
+    full_name: "IEEE European Symposium on Security and Privacy"
+    url: "https://www.ieee-security.org/TC/EuroSP-Index.html"
+    place: "TBD"
+    date: "Jul 2028"
+    tags: ["SEC", "TIER2"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-12-02 23:59"
+
+  # ===================== Hardware (Tier-1 & Tier-2) =====================
   - id: micro2027
     title: "MICRO 2027"
     full_name: "IEEE/ACM International Symposium on Microarchitecture"
@@ -187,18 +210,6 @@ conferences:
     timezone: "AoE"
     expected: true
     deadline: "2027-04-07 23:59"
-
-  - id: ches2027-r4
-    title: "CHES 2027 (Round 4)"
-    full_name: "IACR Transactions on Cryptographic Hardware and Embedded Systems"
-    url: "https://ches.iacr.org/"
-    place: "TBD"
-    date: "Sep 2027"
-    tags: ["HW", "SEC", "TIER2"]
-    timezone: "AoE"
-    expected: false
-    deadline: "2027-04-15 23:59"
-    note: "TCHES Quarterly Issue 4"
 
   - id: asplos2028-spring
     title: "ASPLOS 2028 (Spring)"
@@ -244,16 +255,16 @@ conferences:
     expected: true
     deadline: "2027-09-09 23:59"
 
-  - id: host2028
-    title: "HOST 2028"
-    full_name: "IEEE International Symposium on Hardware Oriented Security and Trust"
-    url: "https://www.hostsymposium.org/"
+  - id: date2028
+    title: "DATE 2028"
+    full_name: "Design, Automation and Test in Europe Conference"
+    url: "https://www.date-conference.com/"
     place: "TBD"
-    date: "May 2028"
-    tags: ["HW", "SEC", "TIER2"]
+    date: "Mar 2028"
+    tags: ["HW", "TIER2"]
     timezone: "AoE"
     expected: true
-    deadline: "2027-10-15 23:59"
+    deadline: "2027-09-20 23:59"
 
   - id: isca2028
     title: "ISCA 2028"
@@ -270,20 +281,20 @@ conferences:
     title: "DAC 2028"
     full_name: "ACM/IEEE Design Automation Conference"
     url: "https://www.dac.com/"
-    place: "TBD"
-    date: "Jun 2028"
-    tags: ["HW", "TIER1"]
-    timezone: "AoE"
+    place: "San Jose, CA, USA"
+    date: "Jun 24–30, 2028"
+    tags: ["HW", "TIER2"]
+    timezone: "UTC-8"
     expected: true
-    deadline: "2027-11-18 23:59"
+    deadline: "2027-11-18 17:00"
 
-  # ===================== System =====================
+  # ===================== System (Tier-1) =====================
   - id: osdi2027
     title: "OSDI 2027"
     full_name: "USENIX Symposium on Operating Systems Design and Implementation"
     url: "https://www.usenix.org/conference/osdi27/call-for-papers"
-    place: "TBD"
-    date: "Jul 2027"
+    place: "Baltimore, MD, USA"
+    date: "Jul 7–9, 2027"
     tags: ["SYS", "TIER1"]
     timezone: "UTC-8"
     expected: false
@@ -291,16 +302,16 @@ conferences:
     deadline: "2026-12-08 17:59"
     notification: "2027-03-16"
 
-  - id: systor2027
-    title: "SYSTOR 2027"
-    full_name: "ACM International Systems and Storage Conference"
-    url: "https://www.systor.org/"
-    place: "TBD"
-    date: "Jun 2027"
-    tags: ["SYS", "TIER2"]
+  - id: atc2027
+    title: "ACM SIGOPS ATC 2027"
+    full_name: "ACM SIGOPS Annual Technical Conference"
+    url: "https://sigops.org/s/conferences/atc/"
+    place: "Rennes, France"
+    date: "Jun 28 – Jul 1, 2027"
+    tags: ["SYS", "TIER1"]
     timezone: "AoE"
-    expected: true
-    deadline: "2027-03-15 23:59"
+    expected: false
+    deadline: "2027-01-19 23:59"
 
   - id: sosp2027
     title: "SOSP 2027"
@@ -311,7 +322,7 @@ conferences:
     tags: ["SYS", "TIER1"]
     timezone: "AoE"
     expected: true
-    deadline: "2027-04-01 23:59"
+    deadline: "2027-04-02 23:59"
 
   - id: eurosys2028-spring
     title: "EuroSys 2028 (Spring)"
@@ -324,28 +335,6 @@ conferences:
     expected: true
     deadline: "2027-05-14 23:59"
 
-  - id: atc2027
-    title: "USENIX ATC 2027"
-    full_name: "USENIX Annual Technical Conference"
-    url: "https://sigops.org/s/conferences/atc/"
-    place: "TBD"
-    date: "Jul 2027"
-    tags: ["SYS", "TIER1"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-06-10 23:59"
-
-  - id: fast2028
-    title: "USENIX FAST 2028"
-    full_name: "USENIX Conference on File and Storage Technologies"
-    url: "https://www.usenix.org/conferences"
-    place: "TBD"
-    date: "Feb 2028"
-    tags: ["SYS", "TIER1"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-09-18 23:59"
-
   - id: eurosys2028-fall
     title: "EuroSys 2028 (Fall)"
     full_name: "European Conference on Computer Systems"
@@ -357,24 +346,13 @@ conferences:
     expected: true
     deadline: "2027-09-24 23:59"
 
-  - id: vee2028
-    title: "VEE 2028"
-    full_name: "ACM SIGPLAN/SIGOPS International Conference on Virtual Execution Environments"
-    url: "https://www.sigplan.org/Conferences/VEE/"
-    place: "TBD"
-    date: "Mar 2028"
-    tags: ["SYS", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-10-15 23:59"
-
-  # ===================== AI =====================
+  # ===================== AI (Tier-1) =====================
   - id: acl2027-arr
     title: "ACL 2027 (ARR)"
     full_name: "Annual Meeting of the Association for Computational Linguistics"
     url: "https://aclrollingreview.org/"
-    place: "TBD"
-    date: "Jul 2027"
+    place: "Kyoto, Japan"
+    date: "Aug 17–22, 2027"
     tags: ["AI", "TIER1"]
     timezone: "AoE"
     expected: false
@@ -385,8 +363,8 @@ conferences:
     title: "ICML 2027"
     full_name: "International Conference on Machine Learning"
     url: "https://icml.cc/"
-    place: "TBD"
-    date: "Jul 2027"
+    place: "Rio de Janeiro, Brazil"
+    date: "Jul 31 – Aug 6, 2027"
     tags: ["AI", "TIER1"]
     timezone: "AoE"
     expected: false
@@ -404,6 +382,18 @@ conferences:
     expected: true
     deadline: "2027-05-15 23:59"
 
+  - id: emnlp2027-arr
+    title: "EMNLP 2027 (ARR)"
+    full_name: "Conference on Empirical Methods in Natural Language Processing"
+    url: "https://aclrollingreview.org/"
+    place: "TBD"
+    date: "Nov 2027"
+    tags: ["AI", "TIER1"]
+    timezone: "AoE"
+    expected: true
+    deadline: "2027-05-25 23:59"
+    note: "ACL Rolling Review"
+
   - id: aaai2028
     title: "AAAI 2028"
     full_name: "AAAI Conference on Artificial Intelligence"
@@ -413,18 +403,7 @@ conferences:
     tags: ["AI", "TIER1"]
     timezone: "AoE"
     expected: true
-    deadline: "2027-08-15 23:59"
-
-  - id: satml2028
-    title: "IEEE SaTML 2028"
-    full_name: "IEEE Conference on Secure and Trustworthy Machine Learning"
-    url: "https://satml.org/"
-    place: "TBD"
-    date: "Apr 2028"
-    tags: ["AI", "SEC", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-09-15 23:59"
+    deadline: "2027-07-28 23:59"
 
   - id: iclr2028
     title: "ICLR 2028"
@@ -436,25 +415,3 @@ conferences:
     timezone: "AoE"
     expected: true
     deadline: "2027-09-25 23:59"
-
-  - id: aistats2028
-    title: "AISTATS 2028"
-    full_name: "International Conference on Artificial Intelligence and Statistics"
-    url: "https://aistats.org/"
-    place: "TBD"
-    date: "May 2028"
-    tags: ["AI", "TIER2"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-10-08 23:59"
-
-  - id: cvpr2028
-    title: "CVPR 2028"
-    full_name: "IEEE/CVF Conference on Computer Vision and Pattern Recognition"
-    url: "https://cvpr.thecvf.com/"
-    place: "TBD"
-    date: "Jun 2028"
-    tags: ["AI", "TIER1"]
-    timezone: "AoE"
-    expected: true
-    deadline: "2027-11-16 23:59"
