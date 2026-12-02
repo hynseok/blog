@@ -1,0 +1,167 @@
+{{- define "main" }}
+{{- $data := site.Data.deadlines }}
+
+<div class="deadlines-page">
+  <header class="page-header dl-header">
+    <h1>{{ .Title }}</h1>
+    {{- if .Description }}
+    <div class="post-description">{{ .Description }}</div>
+    {{- end }}
+    <div class="dl-meta-bar">
+      {{- with $data.updated }}
+      <span>Last updated: <strong>{{ . }}</strong></span>
+      {{- end }}
+      <span class="dl-sep">·</span>
+      <span>Local timezone: <strong id="dl-user-tz">Detecting...</strong></span>
+    </div>
+    <p class="dl-legend">
+      <span class="dl-expected-pill">expected</span> 표시는 아직 올해 CFP가 공개되지 않아 직전 회차 일정을 기준으로 추정한 예상 마감일입니다.
+    </p>
+  </header>
+
+  <section class="dl-controls" aria-label="Deadline filters">
+    <div class="dl-filter-row">
+      <div class="dl-filter-group" role="group" aria-label="Field filters">
+        {{- range $data.tags }}
+        {{- if eq .group "domain" }}
+        <button type="button" class="dl-chip" data-filter-tag="{{ .id }}" data-filter-group="domain" aria-pressed="false">
+          {{ .label }}
+        </button>
+        {{- end }}
+        {{- end }}
+      </div>
+
+      <span class="dl-filter-divider" aria-hidden="true"></span>
+
+      <div class="dl-filter-group" role="group" aria-label="Tier filters">
+        {{- range $data.tags }}
+        {{- if eq .group "tier" }}
+        <button type="button" class="dl-chip dl-chip-tier" data-filter-tag="{{ .id }}" data-filter-group="tier" aria-pressed="false">
+          {{ .label }}
+        </button>
+        {{- end }}
+        {{- end }}
+      </div>
+
+      <button type="button" class="dl-reset-btn" id="dl-reset" hidden>Reset</button>
+    </div>
+
+    <div class="dl-toolbar">
+      <input
+        type="search"
+        id="dl-search"
+        class="dl-search-input"
+        placeholder="학회명, 분야, 장소 검색..."
+        aria-label="Search conferences"
+        autocomplete="off"
+      >
+      <div class="dl-toolbar-right">
+        <span class="dl-count" id="dl-count"></span>
+        <label class="dl-toggle-past">
+          <input type="checkbox" id="dl-show-past">
+          <span>지난 마감 보기</span>
+        </label>
+      </div>
+    </div>
+  </section>
+
+  <section class="dl-list" id="dl-upcoming" aria-label="Upcoming deadlines">
+    {{- range $data.conferences }}
+    {{- $tz := .timezone | default "AoE" }}
+    <article
+      class="dl-card{{ if .expected }} dl-expected{{ end }}"
+      id="conf-{{ .id }}"
+      data-id="{{ .id }}"
+      data-title="{{ .title }}"
+      data-fullname="{{ .full_name }}"
+      data-url="{{ .url }}"
+      data-place="{{ .place | default "" }}"
+      data-confdate="{{ .date | default "" }}"
+      data-tags="{{ delimit .tags "," }}"
+      data-tz="{{ $tz }}"
+      data-deadline="{{ .deadline }}"
+      data-abstract="{{ .abstract_deadline | default "" }}"
+      data-expected="{{ if .expected }}true{{ else }}false{{ end }}"
+    >
+      <div class="dl-card-left">
+        <div class="dl-card-title-row">
+          <h2 class="dl-card-title">
+            <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .title }}</a>
+          </h2>
+          {{- if .expected }}
+          <span class="dl-expected-pill" title="Estimated from previous edition">expected</span>
+          {{- end }}
+        </div>
+
+        {{- with .full_name }}
+        <p class="dl-card-fullname">{{ . }}</p>
+        {{- end }}
+
+        <div class="dl-card-info">
+          {{- if or .date .place }}
+          <span>
+            {{- with .date }}{{ . }}{{ end -}}
+            {{- if and .date .place }} · {{ end -}}
+            {{- with .place }}{{ . }}{{ end -}}
+          </span>
+          {{- end }}
+          {{- with .note }}
+          <span class="dl-card-note">{{ . }}</span>
+          {{- end }}
+        </div>
+
+        <div class="dl-card-tags">
+          {{- range .tags }}
+          <span class="dl-tag dl-tag-{{ lower . }}">{{ . }}</span>
+          {{- end }}
+        </div>
+      </div>
+
+      <div class="dl-card-right">
+        <div class="dl-timer" aria-live="off">--d --h --m --s</div>
+
+        <div class="dl-dates">
+          {{- with .abstract_deadline }}
+          <div class="dl-date-row dl-date-sub">
+            <span class="dl-date-label">Abstract</span>
+            <span class="dl-date-val" data-raw-date="{{ . }}" data-raw-tz="{{ $tz }}">{{ . }} {{ $tz }}</span>
+          </div>
+          {{- end }}
+          <div class="dl-date-row">
+            <span class="dl-date-label">Paper</span>
+            <span class="dl-date-val dl-primary-date" data-raw-date="{{ .deadline }}" data-raw-tz="{{ $tz }}">{{ .deadline }} {{ $tz }}</span>
+          </div>
+          <div class="dl-date-row dl-date-local">
+            <span class="dl-date-label">Local</span>
+            <span class="dl-local-val">--</span>
+          </div>
+          {{- with .notification }}
+          <div class="dl-date-row dl-date-sub">
+            <span class="dl-date-label">Notify</span>
+            <span class="dl-date-val">{{ . }}</span>
+          </div>
+          {{- end }}
+        </div>
+
+        <div class="dl-actions">
+          <button type="button" class="dl-ics-btn" title="Download .ics calendar event">
+            + .ics
+          </button>
+        </div>
+      </div>
+    </article>
+    {{- end }}
+  </section>
+
+  <p class="dl-empty" id="dl-empty" hidden>조건에 해당하는 예정된 학회 마감이 없습니다.</p>
+
+  <section class="dl-past-section" id="dl-past-section" hidden>
+    <h2 class="dl-section-heading">Past Deadlines</h2>
+    <div class="dl-list" id="dl-past"></div>
+  </section>
+</div>
+
+{{- $js := resources.Get "js/deadlines.js" | resources.Minify | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" crossorigin="anonymous"></script>
+
+{{- end }}
