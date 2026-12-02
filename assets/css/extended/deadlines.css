@@ -6,6 +6,10 @@
   margin-bottom: 3rem;
 }
 
+.deadlines-page [hidden] {
+  display: none !important;
+}
+
 .dl-header {
   margin-bottom: 1.5rem;
 }
