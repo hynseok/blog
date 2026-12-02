@@ -1,5 +1,5 @@
 ---
 title: "Search"
-placeholder: Search demo site with full text fuzzy search ...
+placeholder: "검색어를 입력하세요..."
 layout: "search"
 ---

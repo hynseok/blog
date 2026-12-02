@@ -4,7 +4,7 @@ date: 2025-10-10T07:00:00+09:00
 # weight: 1
 # aliases: ["/first"]
 tags: ["pen-testing", "hacking"]
-author: "Me"
+author: "hynseok"
 categories: ["Penetration Testing"]
 # author: ["Me", "You"] # multiple authors
 

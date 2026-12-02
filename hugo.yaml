@@ -26,7 +26,7 @@ params:
   title: 해커가 되고싶다
   description: "해커가 되고싶어요."
   keywords: [Blog, Portfolio, Hacker, Developer, Programmer]
-  author: Me
+  author: "hynseok"
   # author: ["Me", "You"] # multiple authors
   images: ["/web-app-manifest-512x512.png"] # for opengraph, twitter-cards and schema
   DateFormat: "January 2, 2006"
@@ -55,7 +55,8 @@ params:
     favicon: "/favicon.ico"
     favicon16x16: "/favicon-16x16.png"
     favicon32x32: "/favicon-32x32.png"
-    apple_touch_icon: "/favicons/apple-touch-icon.png"
+    apple_touch_icon: "/apple-touch-icon.png"
+    safari_pinned_tab: "/favicon.svg"
 
   label:
     text: "해커가 되고싶다"

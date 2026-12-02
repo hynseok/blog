@@ -4,7 +4,7 @@ date: 2025-09-29T07:00:00+09:00
 # weight: 1
 # aliases: ["/first"]
 tags: ["linux", "kernel"]
-author: "Me"
+author: "hynseok"
 categories: ["Kernel"]
 # author: ["Me", "You"] # multiple authors
 
@@ -34,8 +34,6 @@ editPost:
     Text: "Suggest Changes" # edit text
     appendFilePath: true # to append file path to Edit link
 ---
-
-# vmlinux 란?
 
 리눅스 커널을 한 번이라도 빌드한 경험이 있다면 `vmlinux`와 `vmlinuz`라는 파일을 본 경험이 있을 것입니다. 빌드 경험이 없더라도, 리눅스 루트 파일시스템을 돌아다니다가 `/boot` 디렉토리 내에 있는 `vmlinuz` 혹은 `bzImage`를 보았을 수도 있고요.
 

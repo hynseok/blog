@@ -4,7 +4,7 @@ date: 2025-11-02T07:00:00+09:00
 # weight: 1
 # aliases: ["/first"]
 tags: ["pen-testing", "hacking"]
-author: "Me"
+author: "hynseok"
 categories: ["Penetration Testing"]
 # author: ["Me", "You"] # multiple authors
 
@@ -35,7 +35,7 @@ editPost:
     appendFilePath: true # to append file path to Edit link
 ---
 
-# Enumeration
+## Enumeration
 
 ### Nmap
 ```
@@ -48,7 +48,7 @@ PORT      STATE SERVICE
 ![sau-1.png](images/sau/sau-1.png)
 - 55555번 포트로 http 접속을 해 보니 request-basket이라는 서비스가 나왔습니다.
 
-# Exploitation
+## Exploitation
 ### CVE-2023-27163
 ```python
 #!/usr/bin/env python3
@@ -129,7 +129,7 @@ if __name__ == "__main__":
 - SSRF를 통해 80포트 내부 서비스에 페이로드를 전달합니다.
 - 80포트 Maltrail의 RCE 취약점을 통해 리버스 쉘을 획득합니다.
 
-# Privilege Escalation
+## Privilege Escalation
 ```shell
 sudo -l
 Matching Defaults entries for puma on sau:

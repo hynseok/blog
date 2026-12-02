@@ -5,7 +5,7 @@ tags:
   - VM
   - CVM
   - TEE
-author: Me
+author: "hynseok"
 categories:
   - Paper Review
 showToc: true
@@ -33,7 +33,6 @@ editPost:
   appendFilePath: true
 ---
 
-# TETD: Trusted Execution in Trusted Domains
 - Usenix Security '25 발표 논문
 - [논문 링크](https://www.usenix.org/system/files/usenixsecurity25-wang-zhanbo.pdf)
 

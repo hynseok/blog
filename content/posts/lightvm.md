@@ -2,7 +2,7 @@
 title: "My VM is Lighter (and Safer) than your Container"
 date: 2026-05-09T00:00:00+09:00
 tags: ["VM", "Container"]
-author: "Me"
+author: "hynseok"
 categories: ["Paper Review"]
 
 showToc: true
@@ -31,7 +31,6 @@ editPost:
     appendFilePath: true # to append file path to Edit link
 ---
 
-# My VM is Lighter (and Safer) than your Container
 - SOSP '17 발표 논문
 - [논문 링크](https://dl.acm.org/doi/10.1145/3132747.3132763)
 

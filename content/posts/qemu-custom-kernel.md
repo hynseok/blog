@@ -4,7 +4,7 @@ date: 2025-08-05T00:00:00+09:00
 # weight: 1
 # aliases: ["/first"]
 tags: ["linux", "qemu"]
-author: "Me"
+author: "hynseok"
 categories: ["Kernel"]
 # author: ["Me", "You"] # multiple authors
 
