@@ -193,7 +193,7 @@ Session completed.
 ## Privilege Escalation
 
 
-```
+```bash
 sudo -l
 ```
 * sudo -l옵션을 통해 해당 사용자가 사용할 수 있는 명령어를 확인합니다.

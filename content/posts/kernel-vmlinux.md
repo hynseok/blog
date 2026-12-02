@@ -45,7 +45,7 @@ editPost:
 
 vmlinux는 기본적으로 정적 링크되어 있으며, 디버그 인포가 포함되어 있습니다. 또한 압축되어 있지 않습니다.
 
-```
+```text
 $ readelf -h vmlinux
 ELF Header:
   Magic:   7f 45 4c 46 02 01 01 00 00 00 00 00 00 00 00 00

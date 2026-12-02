@@ -35,7 +35,7 @@ editPost:
     appendFilePath: true # to append file path to Edit link
 ---
 
-```
+```text
 local ip : 192.168.45.231  
 remote ip : 192.168.152.136
 ```

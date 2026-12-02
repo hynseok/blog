@@ -38,7 +38,7 @@ editPost:
 ## Enumeration
 
 ### Nmap
-```
+```text
 PORT      STATE SERVICE
 │22/tcp    open  ssh
 │55555/tcp open  unknown
