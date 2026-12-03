@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Penetration Testing on 해커가 되고싶다</title>
+    <link>https://blog.cbum.org/categories/penetration-testing/</link>
+    <description>Recent content in Penetration Testing on 해커가 되고싶다</description>
+    <image>
+      <title>해커가 되고싶다</title>
+      <url>https://blog.cbum.org/web-app-manifest-512x512.png</url>
+      <link>https://blog.cbum.org/web-app-manifest-512x512.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Sun, 02 Nov 2025 07:00:00 +0900</lastBuildDate>
+    <atom:link href="https://blog.cbum.org/categories/penetration-testing/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sau Writeup</title>
+      <link>https://blog.cbum.org/posts/sau-writeup/</link>
+      <pubDate>Sun, 02 Nov 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/sau-writeup/</guid>
+      <description>Hack The Box lab Sau Writeup</description>
+    </item>
+    <item>
+      <title>Updown Writeup</title>
+      <link>https://blog.cbum.org/posts/updown-writeup/</link>
+      <pubDate>Mon, 13 Oct 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/updown-writeup/</guid>
+      <description>Hack The Box lab Updown Writeup</description>
+    </item>
+    <item>
+      <title>Busqueda Writeup</title>
+      <link>https://blog.cbum.org/posts/busqueda/</link>
+      <pubDate>Fri, 10 Oct 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/busqueda/</guid>
+      <description>Hack The Box lab Baraqueda Writeup</description>
+    </item>
+    <item>
+      <title>Stapler Writeup</title>
+      <link>https://blog.cbum.org/posts/stapler-writeup/</link>
+      <pubDate>Fri, 19 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/stapler-writeup/</guid>
+      <description>Offsec PGP lab Stapler Writeup</description>
+    </item>
+    <item>
+      <title>Insanity Hosting Writeup</title>
+      <link>https://blog.cbum.org/posts/insanity-hosting/</link>
+      <pubDate>Wed, 10 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/insanity-hosting/</guid>
+      <description>Offsec PGP lab Insanity Hosting Writeup</description>
+    </item>
+    <item>
+      <title>Monitoring Writeup</title>
+      <link>https://blog.cbum.org/posts/monitoring-writeup/</link>
+      <pubDate>Tue, 09 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/monitoring-writeup/</guid>
+      <description>Offsec PGP lab Monitoring Writeup</description>
+    </item>
+    <item>
+      <title>Loly Writeup</title>
+      <link>https://blog.cbum.org/posts/loly-writeup/</link>
+      <pubDate>Tue, 09 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/loly-writeup/</guid>
+      <description>Offsec PGP lab Loly Writeup</description>
+    </item>
+    <item>
+      <title>DriftingBlues6 Writeup</title>
+      <link>https://blog.cbum.org/posts/driftingblues-writeup/</link>
+      <pubDate>Sun, 07 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/driftingblues-writeup/</guid>
+      <description>Offsec PGP lab DriftingBlues6 Writeup</description>
+    </item>
+    <item>
+      <title>DC-9 Writeup</title>
+      <link>https://blog.cbum.org/posts/dc-9-writeup/</link>
+      <pubDate>Sat, 06 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/dc-9-writeup/</guid>
+      <description>Offsec PGP lab DC-9 Writeup</description>
+    </item>
+    <item>
+      <title>Blogger Writeup</title>
+      <link>https://blog.cbum.org/posts/blogger-writeup/</link>
+      <pubDate>Wed, 03 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/blogger-writeup/</guid>
+      <description>Offsec PGP lab Blogger Writeup</description>
+    </item>
+    <item>
+      <title>Potato Writeup</title>
+      <link>https://blog.cbum.org/posts/potato-writeup/</link>
+      <pubDate>Tue, 02 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/potato-writeup/</guid>
+      <description>Offsec PGP lab Potato Writeup</description>
+    </item>
+  </channel>
+</rss>

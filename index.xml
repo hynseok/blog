@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>해커가 되고싶다</title>
+    <link>https://blog.cbum.org/</link>
+    <description>Recent content on 해커가 되고싶다</description>
+    <image>
+      <title>해커가 되고싶다</title>
+      <url>https://blog.cbum.org/web-app-manifest-512x512.png</url>
+      <link>https://blog.cbum.org/web-app-manifest-512x512.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 19 May 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://blog.cbum.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TETD: Trusted Execution in Trusted Domains</title>
+      <link>https://blog.cbum.org/posts/tetd/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/tetd/</guid>
+      <description>TETD: Trusted Execution in Trusted Domains</description>
+    </item>
+    <item>
+      <title>Hardware Assisted Security Architecture</title>
+      <link>https://blog.cbum.org/posts/hardware-security/</link>
+      <pubDate>Mon, 18 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/hardware-security/</guid>
+      <description>Taxonomy on Hardware-Assisted Security Architectures</description>
+    </item>
+    <item>
+      <title>My VM is Lighter (and Safer) than your Container</title>
+      <link>https://blog.cbum.org/posts/lightvm/</link>
+      <pubDate>Sat, 09 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/lightvm/</guid>
+      <description>My VM is Lighter (and Safer) than your Container (LightVM)</description>
+    </item>
+    <item>
+      <title>Sau Writeup</title>
+      <link>https://blog.cbum.org/posts/sau-writeup/</link>
+      <pubDate>Sun, 02 Nov 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/sau-writeup/</guid>
+      <description>Hack The Box lab Sau Writeup</description>
+    </item>
+    <item>
+      <title>Updown Writeup</title>
+      <link>https://blog.cbum.org/posts/updown-writeup/</link>
+      <pubDate>Mon, 13 Oct 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/updown-writeup/</guid>
+      <description>Hack The Box lab Updown Writeup</description>
+    </item>
+    <item>
+      <title>Busqueda Writeup</title>
+      <link>https://blog.cbum.org/posts/busqueda/</link>
+      <pubDate>Fri, 10 Oct 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/busqueda/</guid>
+      <description>Hack The Box lab Baraqueda Writeup</description>
+    </item>
+    <item>
+      <title>vmlinux 란?</title>
+      <link>https://blog.cbum.org/posts/kernel-vmlinux/</link>
+      <pubDate>Mon, 29 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/kernel-vmlinux/</guid>
+      <description>linux의 vmlinux와 vmlinuz가 무엇인지 알아보는 글</description>
+    </item>
+    <item>
+      <title>Stapler Writeup</title>
+      <link>https://blog.cbum.org/posts/stapler-writeup/</link>
+      <pubDate>Fri, 19 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/stapler-writeup/</guid>
+      <description>Offsec PGP lab Stapler Writeup</description>
+    </item>
+    <item>
+      <title>Insanity Hosting Writeup</title>
+      <link>https://blog.cbum.org/posts/insanity-hosting/</link>
+      <pubDate>Wed, 10 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/insanity-hosting/</guid>
+      <description>Offsec PGP lab Insanity Hosting Writeup</description>
+    </item>
+    <item>
+      <title>Monitoring Writeup</title>
+      <link>https://blog.cbum.org/posts/monitoring-writeup/</link>
+      <pubDate>Tue, 09 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/monitoring-writeup/</guid>
+      <description>Offsec PGP lab Monitoring Writeup</description>
+    </item>
+    <item>
+      <title>Loly Writeup</title>
+      <link>https://blog.cbum.org/posts/loly-writeup/</link>
+      <pubDate>Tue, 09 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/loly-writeup/</guid>
+      <description>Offsec PGP lab Loly Writeup</description>
+    </item>
+    <item>
+      <title>DriftingBlues6 Writeup</title>
+      <link>https://blog.cbum.org/posts/driftingblues-writeup/</link>
+      <pubDate>Sun, 07 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/driftingblues-writeup/</guid>
+      <description>Offsec PGP lab DriftingBlues6 Writeup</description>
+    </item>
+    <item>
+      <title>DC-9 Writeup</title>
+      <link>https://blog.cbum.org/posts/dc-9-writeup/</link>
+      <pubDate>Sat, 06 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/dc-9-writeup/</guid>
+      <description>Offsec PGP lab DC-9 Writeup</description>
+    </item>
+    <item>
+      <title>Blogger Writeup</title>
+      <link>https://blog.cbum.org/posts/blogger-writeup/</link>
+      <pubDate>Wed, 03 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/blogger-writeup/</guid>
+      <description>Offsec PGP lab Blogger Writeup</description>
+    </item>
+    <item>
+      <title>Potato Writeup</title>
+      <link>https://blog.cbum.org/posts/potato-writeup/</link>
+      <pubDate>Tue, 02 Sep 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/potato-writeup/</guid>
+      <description>Offsec PGP lab Potato Writeup</description>
+    </item>
+    <item>
+      <title>QEMU로 Ubuntu VM에 커스텀 커널 올리기</title>
+      <link>https://blog.cbum.org/posts/qemu-custom-kernel/</link>
+      <pubDate>Tue, 05 Aug 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/qemu-custom-kernel/</guid>
+      <description>QEMU를 사용하여 Ubuntu VM에 커스텀 리눅스 커널을 설치하고 부팅하는 방법</description>
+    </item>
+    <item>
+      <title>Conference Deadlines</title>
+      <link>https://blog.cbum.org/deadlines/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://blog.cbum.org/deadlines/</guid>
+      <description>Security, Hardware, System, and AI conference submission deadlines</description>
+    </item>
+  </channel>
+</rss>

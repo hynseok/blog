@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>VM on 해커가 되고싶다</title>
+    <link>https://blog.cbum.org/tags/vm/</link>
+    <description>Recent content in VM on 해커가 되고싶다</description>
+    <image>
+      <title>해커가 되고싶다</title>
+      <url>https://blog.cbum.org/web-app-manifest-512x512.png</url>
+      <link>https://blog.cbum.org/web-app-manifest-512x512.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 19 May 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://blog.cbum.org/tags/vm/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>TETD: Trusted Execution in Trusted Domains</title>
+      <link>https://blog.cbum.org/posts/tetd/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/tetd/</guid>
+      <description>TETD: Trusted Execution in Trusted Domains</description>
+    </item>
+    <item>
+      <title>My VM is Lighter (and Safer) than your Container</title>
+      <link>https://blog.cbum.org/posts/lightvm/</link>
+      <pubDate>Sat, 09 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/posts/lightvm/</guid>
+      <description>My VM is Lighter (and Safer) than your Container (LightVM)</description>
+    </item>
+  </channel>
+</rss>

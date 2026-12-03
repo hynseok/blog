@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Tags on 해커가 되고싶다</title>
+    <link>https://blog.cbum.org/tags/</link>
+    <description>Recent content in Tags on 해커가 되고싶다</description>
+    <image>
+      <title>해커가 되고싶다</title>
+      <url>https://blog.cbum.org/web-app-manifest-512x512.png</url>
+      <link>https://blog.cbum.org/web-app-manifest-512x512.png</link>
+    </image>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Tue, 19 May 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://blog.cbum.org/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CVM</title>
+      <link>https://blog.cbum.org/tags/cvm/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/cvm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>TEE</title>
+      <link>https://blog.cbum.org/tags/tee/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/tee/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VM</title>
+      <link>https://blog.cbum.org/tags/vm/</link>
+      <pubDate>Tue, 19 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/vm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hardware Security</title>
+      <link>https://blog.cbum.org/tags/hardware-security/</link>
+      <pubDate>Mon, 18 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/hardware-security/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Container</title>
+      <link>https://blog.cbum.org/tags/container/</link>
+      <pubDate>Sat, 09 May 2026 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/container/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hacking</title>
+      <link>https://blog.cbum.org/tags/hacking/</link>
+      <pubDate>Sun, 02 Nov 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/hacking/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pen-Testing</title>
+      <link>https://blog.cbum.org/tags/pen-testing/</link>
+      <pubDate>Sun, 02 Nov 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/pen-testing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kernel</title>
+      <link>https://blog.cbum.org/tags/kernel/</link>
+      <pubDate>Mon, 29 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/kernel/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>https://blog.cbum.org/tags/linux/</link>
+      <pubDate>Mon, 29 Sep 2025 07:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/linux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qemu</title>
+      <link>https://blog.cbum.org/tags/qemu/</link>
+      <pubDate>Tue, 05 Aug 2025 00:00:00 +0900</pubDate>
+      <guid>https://blog.cbum.org/tags/qemu/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
