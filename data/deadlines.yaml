@@ -16,7 +16,7 @@
 #   note              : optional short note
 # ------------------------------------------------------------------
 
-updated: "2026-12-02"
+updated: "2026-12-03"
 
 tags:
   - id: SEC
@@ -358,6 +358,19 @@ conferences:
     expected: false
     deadline: "2027-01-04 23:59"
     note: "ACL Rolling Review"
+
+  - id: ijcai2027
+    title: "IJCAI 2027"
+    full_name: "International Joint Conference on Artificial Intelligence"
+    url: "https://2027.ijcai.org/"
+    place: "Kyoto, Japan"
+    date: "Aug 7–13, 2027"
+    tags: ["AI", "TIER1"]
+    timezone: "AoE"
+    expected: false
+    abstract_deadline: "2027-01-04 23:59"
+    deadline: "2027-01-11 23:59"
+    notification: "2027-04-21"
 
   - id: icml2027
     title: "ICML 2027"
